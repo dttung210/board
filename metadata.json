@@ -1,0 +1,5 @@
+{
+  "name": "Teaching Board AI",
+  "description": "A hybrid geometry teaching board with virtual tools and Gemini AI tutor support.",
+  "requestFramePermissions": []
+}
